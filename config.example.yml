@@ -1,0 +1,10 @@
+# TestFlightToGithub config
+# Copy to config.yml and fill in your values.
+# Any value here can be overridden with a CLI argument.
+
+app_store_connect:
+  app_id: "1234567890"
+  apple_id: "you@example.com"
+
+github:
+  repo: "owner/repo-name"
